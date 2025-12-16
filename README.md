@@ -8,5 +8,6 @@ pnpm run dev
 ```
 # How to deploy it
 ```
+pnpm run build
 pnpm run deploy
 ```
